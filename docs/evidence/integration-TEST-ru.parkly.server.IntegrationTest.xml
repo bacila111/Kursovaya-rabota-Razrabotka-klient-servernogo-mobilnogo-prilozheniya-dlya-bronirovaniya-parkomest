@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="ru.parkly.server.IntegrationTest" tests="13" skipped="0" failures="0" errors="0" timestamp="2026-11-17T11:21:29.325Z" hostname="DK-BACILA" time="4.665">
+  <properties/>
+  <testcase name="adjacent intervals allowed()" classname="ru.parkly.server.IntegrationTest" time="0.206"/>
+  <testcase name="two concurrent reservations allow only one confirmation()" classname="ru.parkly.server.IntegrationTest" time="0.121"/>
+  <testcase name="reservation price and availability update()" classname="ru.parkly.server.IntegrationTest" time="0.114"/>
+  <testcase name="other user cannot view or cancel booking()" classname="ru.parkly.server.IntegrationTest" time="0.175"/>
+  <testcase name="search matches name and address and unknown query empty()" classname="ru.parkly.server.IntegrationTest" time="0.036"/>
+  <testcase name="started booking cannot be cancelled()" classname="ru.parkly.server.IntegrationTest" time="0.104"/>
+  <testcase name="invalid registration rejected()" classname="ru.parkly.server.IntegrationTest" time="0.027"/>
+  <testcase name="invalid credentials rejected()" classname="ru.parkly.server.IntegrationTest" time="0.258"/>
+  <testcase name="cancel releases slot and cannot cancel twice()" classname="ru.parkly.server.IntegrationTest" time="0.147"/>
+  <testcase name="expired JWT rejected()" classname="ru.parkly.server.IntegrationTest" time="1.53"/>
+  <testcase name="REST authentication validation and booking lifecycle()" classname="ru.parkly.server.IntegrationTest" time="0.291"/>
+  <testcase name="register normalizes email and hashes password()" classname="ru.parkly.server.IntegrationTest" time="0.164"/>
+  <testcase name="duplicate email rejected()" classname="ru.parkly.server.IntegrationTest" time="0.169"/>
+  <system-out><![CDATA[14:21:29 INFO  c.z.hikari.HikariDataSource - HikariPool-1 - Starting...
+14:21:29 INFO  c.z.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@226b143b
+14:21:29 INFO  c.z.hikari.HikariDataSource - HikariPool-1 - Start completed.
+14:21:30 INFO  o.flywaydb.core.FlywayExecutor - Database: jdbc:postgresql://localhost:55432/parkly_test (PostgreSQL 18.3)
+14:21:30 INFO  o.f.c.i.command.DbValidate - Successfully validated 3 migrations (execution time 00:00.065s)
+14:21:30 INFO  o.f.c.i.command.DbMigrate - Current version of schema "public": 3
+14:21:30 INFO  o.f.c.i.command.DbMigrate - Schema "public" is up to date. No migration necessary.
+14:21:32 INFO  io.ktor.test - No ktor.deployment.watch patterns specified, automatic reload is not active.
+14:21:33 INFO  io.ktor.test - Application started in 0.232 seconds.
+14:21:33 INFO  io.ktor.test - Responding at http://localhost:80
+14:21:33 INFO  io.ktor.test - Responding at https://localhost:443
+14:21:33 INFO  io.ktor.test - No ktor.deployment.watch patterns specified, automatic reload is not active.
+14:21:33 INFO  io.ktor.test - Application started in 0.003 seconds.
+14:21:33 INFO  io.ktor.test - Responding at http://localhost:80
+14:21:33 INFO  io.ktor.test - Responding at https://localhost:443
+14:21:33 INFO  c.z.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+14:21:34 INFO  c.z.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-17",
+  "device": "Android 15 API 35 AOSP ATD, 2 GB RAM",
+  "reports": [
+    {
+      "category": "unit",
+      "tests": "8",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "category": "integration",
+      "tests": "13",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "category": "android",
+      "tests": "2",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    }
+  ]
+}

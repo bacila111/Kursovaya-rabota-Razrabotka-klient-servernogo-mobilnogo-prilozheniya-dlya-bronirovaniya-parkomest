@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuites tests="2" failures="0" errors="0" skipped="0" time="25.979" timestamp="2026-11-17T11:22:08" hostname="localhost">
+  <testsuite name="ru.parkly.android.BookingFlowTest" tests="1" failures="0" errors="0" skipped="0" time="25.53" timestamp="2026-11-17T11:22:08" hostname="localhost">
+    <properties>
+      <property name="device" value="Parkly_API35(AVD) - 15" />
+      <property name="flavor" value="" />
+      <property name="project" value=":app" />
+    </properties>
+    <testcase name="registerSearchRotateBookCancelAndTheme" classname="ru.parkly.android.BookingFlowTest" time="25.53" />
+  </testsuite>
+  <testsuite name="ru.parkly.android.HistoryTest" tests="1" failures="0" errors="0" skipped="0" time="0.034" timestamp="2026-11-17T11:22:08" hostname="localhost">
+    <properties>
+      <property name="device" value="Parkly_API35(AVD) - 15" />
+      <property name="flavor" value="" />
+      <property name="project" value=":app" />
+    </properties>
+    <testcase name="historyIsBoundedPersistentUniqueAndAccountScoped" classname="ru.parkly.android.HistoryTest" time="0.034" />
+  </testsuite>
+</testsuites>

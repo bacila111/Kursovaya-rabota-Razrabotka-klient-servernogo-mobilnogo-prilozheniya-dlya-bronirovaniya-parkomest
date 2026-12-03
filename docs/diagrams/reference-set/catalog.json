@@ -1,0 +1,98 @@
+[
+  {
+    "number": 1,
+    "title": "TO-BE: поиск и создание брони, часть 1",
+    "stem": "01-bpmn-booking",
+    "reference_page": 6
+  },
+  {
+    "number": 2,
+    "title": "TO-BE: просмотр и отмена брони, часть 2",
+    "stem": "02-bpmn-cancel",
+    "reference_page": 6
+  },
+  {
+    "number": 3,
+    "title": "TO-BE: подготовка учебного каталога",
+    "stem": "03-bpmn-catalog",
+    "reference_page": 7
+  },
+  {
+    "number": 4,
+    "title": "Диаграмма Ганта, часть 1",
+    "stem": "04-gantt-1",
+    "reference_page": 15
+  },
+  {
+    "number": 5,
+    "title": "Диаграмма Ганта, часть 2",
+    "stem": "05-gantt-2",
+    "reference_page": 15
+  },
+  {
+    "number": 6,
+    "title": "Диаграмма Ганта, часть 3",
+    "stem": "06-gantt-3",
+    "reference_page": 15
+  },
+  {
+    "number": 7,
+    "title": "Контекст системы в модели C4",
+    "stem": "07-c4-context",
+    "reference_page": 17
+  },
+  {
+    "number": 8,
+    "title": "Контейнеры системы в модели C4",
+    "stem": "08-c4-containers",
+    "reference_page": 18
+  },
+  {
+    "number": 9,
+    "title": "Компоненты серверного приложения в модели C4",
+    "stem": "09-c4-components",
+    "reference_page": 19
+  },
+  {
+    "number": 10,
+    "title": "Логическая модель базы данных",
+    "stem": "10-erd",
+    "reference_page": 21
+  },
+  {
+    "number": 11,
+    "title": "Дерево зависимостей функций приложения",
+    "stem": "11-function-tree",
+    "reference_page": 23
+  },
+  {
+    "number": 12,
+    "title": "Диаграмма прецедентов приложения",
+    "stem": "12-use-case",
+    "reference_page": 24
+  },
+  {
+    "number": 13,
+    "title": "Последовательность: поиск и проверка доступности",
+    "stem": "13-sequence-search",
+    "reference_page": 25
+  },
+  {
+    "number": 14,
+    "title": "Последовательность: создание брони и расчёт цены",
+    "stem": "14-sequence-booking",
+    "reference_page": 26
+  },
+  {
+    "number": 15,
+    "title": "Последовательность: отмена собственной брони",
+    "stem": "15-sequence-cancel",
+    "reference_page": 27
+  },
+  {
+    "number": 16,
+    "title": "Путь пользователя приложения Parkly",
+    "stem": "16-user-journey",
+    "reference_page": 28
+  }
+]

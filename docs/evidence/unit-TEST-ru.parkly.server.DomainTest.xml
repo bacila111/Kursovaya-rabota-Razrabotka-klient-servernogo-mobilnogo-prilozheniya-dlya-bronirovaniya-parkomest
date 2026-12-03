@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="ru.parkly.server.DomainTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-11-17T11:21:27.439Z" hostname="DK-BACILA" time="0.594">
+  <properties/>
+  <testcase name="valid half hour slot has correct price()" classname="ru.parkly.server.DomainTest" time="0.046"/>
+  <testcase name="invalid timestamp rejected()" classname="ru.parkly.server.DomainTest" time="0.048"/>
+  <testcase name="past start rejected()" classname="ru.parkly.server.DomainTest" time="0.001"/>
+  <testcase name="more than seven days rejected()" classname="ru.parkly.server.DomainTest" time="0.0"/>
+  <testcase name="non half hour start rejected()" classname="ru.parkly.server.DomainTest" time="0.001"/>
+  <testcase name="hashes are salted and password verified()" classname="ru.parkly.server.DomainTest" time="0.456"/>
+  <testcase name="zero duration rejected()" classname="ru.parkly.server.DomainTest" time="0.002"/>
+  <testcase name="reverse interval rejected()" classname="ru.parkly.server.DomainTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
